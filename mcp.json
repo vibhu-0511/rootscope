@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "rootscope": {
+      "command": "python",
+      "args": ["-m", "mcp_server"],
+      "cwd": "${workspaceFolder}/backend",
+      "env": {
+        "ROOTSCOPE_API_URL": "http://localhost:8000",
+        "ROOTSCOPE_WORKSPACE_ID": "<your-workspace-id>",
+        "ROOTSCOPE_API_KEY": ""
+      }
+    }
+  }
+}

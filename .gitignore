@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.local
+.env.*.local
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+.next/
+out/
+.turbo/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local data
+*.sqlite
+*.db
+data/
+logs/
+
+# Runtime / build artifacts
+*.log
+celerybeat-schedule
+celerybeat.pid
+
+# HuggingFace model cache (large, user-specific)
+.cache/
+
+# Claude Code session files
+.claude/
